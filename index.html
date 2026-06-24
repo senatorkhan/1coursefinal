@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Засыпай на Премьере</title>
+  <link rel="stylesheet" href="./stylesheets/reset.css">
+  <link rel="stylesheet" href="./stylesheets/main.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="page-header section__dark">
+      <a href="./index.html" class="logo">
+        <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+      </a>
+
+      <nav class="page-header__nav">
+        <a class="page-header__nav-link" href="#hero">О нас</a>
+        <a class="page-header__nav-link" href="#festivals">Фестиваль</a>
+        <a class="page-header__nav-link" href="#merch">Мерч</a>
+        <a class="page-header__nav-link" href="#franchise">Франшиза</a>
+      </nav>
+
+      <button class="btn btn--primary page-header__cta" onclick="openBookingModal()">Забронировать сеанс</button>
+
+      <button class="page-header__burger" data-nav-open aria-label="Меню">
+        <span class="page-header__burger-line"></span>
+        <span class="page-header__burger-line"></span>
+        <span class="page-header__burger-line"></span>
+      </button>
+    </header>
+
+    <!-- NAV DRAWER (mobile) -->
+    <div class="nav-drawer" id="navDrawer">
+      <div class="nav-drawer__overlay" data-nav-close></div>
+      <div class="nav-drawer__panel">
+        <button class="nav-drawer__close" data-nav-close aria-label="Закрыть">✕</button>
+        <a class="nav-drawer__link" href="#hero">О нас</a>
+        <a class="nav-drawer__link" href="#festivals">Фестиваль</a>
+        <a class="nav-drawer__link" href="#merch">Мерч</a>
+        <a class="nav-drawer__link" href="#franchise">Франшиза</a>
+        <button class="btn btn--primary nav-drawer__cta" onclick="openBookingModal()">Забронировать сеанс</button>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <video class="hero__video" autoplay muted loop playsinline>
+        <source src="./assets/images/preview-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero__gradient"></div>
+      <div class="hero__stars" data-stars="50"></div>
+
+      <div class="hero__content">
+        <div class="hero__badge">УПРАВЛЯЕМЫЕ СНОВИДЕНИЯ · ТОЧКИ В ТВОЁМ ГОРОДЕ</div>
+        <h1 class="hero__title">Ты становишься<br>героем <em class="hero__title-accent">фильма</em><br>во сне</h1>
+        <p class="hero__subtitle">Заходи в капсулу, выбирай сновидение из каталога онлайн-кинотеатра — и погружайся в историю, где ты главный персонаж.</p>
+        <div class="hero__buttons">
+          <button class="btn btn--primary" data-open-modal="hero" data-modal-type="booking">Забронировать сеанс</button>
+          <a class="btn btn--ghost" href="#steps">Как это работает</a>
+        </div>
+      </div>
+
+      <!-- Booking Modal -->
+      <div class="section-modal" data-section-modal="booking">
+        <div class="section-modal__overlay"></div>
+        <div class="section-modal__dialog">
+          <div class="section-modal__glow1"></div>
+          <div class="section-modal__glow2"></div>
+          <div class="section-modal__stars" data-stars="25"></div>
+          <button class="section-modal__close" data-close-modal aria-label="Закрыть">✕</button>
+          <div class="section-modal__handle"></div>
+          <div class="section-modal__content">
+            <form class="section-modal__form">
+              <div class="section-modal__badge"><i class="ti ti-moon"></i> ЗАБРОНИРУЙ СЕАНС</div>
+              <h2 class="section-modal__title">Посети нас <em class="section-modal__title-accent">в своем городе</em></h2>
+              <p class="section-modal__subtitle">Оставь контакты — специалист свяжется с тобой для бронирования капсулы сна</p>
+              <div class="form__group">
+                <label class="form__label">ИМЯ</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-user form__input-icon"></i>
+                  <input class="form__input" type="text" placeholder="Как вас зовут?" autocomplete="name" required>
+                </div>
+              </div>
+              <div class="form__group">
+                <label class="form__label">НОМЕР ТЕЛЕФОНА</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-phone form__input-icon"></i>
+                  <input class="form__input" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+                </div>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">
+                <i class="ti ti-send"></i> Отправить заявку
+              </button>
+              <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+            <div class="form-success">
+
+                <div class="form-success__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M5 13L10 18L19 7"
+                      stroke="#00BCD4"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+              </div>
+              <h3 class="form-success__title">Заявка отправлена!</h3>
+              <p class="form-success__text">Мы получили ваши данные и свяжемся с вами в течение одного рабочего дня.</p>
+              <div class="form-success__pill"><i class="ti ti-clock"></i> Ответим до завтра</div>
+              <button class="form-success__close" data-close-modal>Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="steps">
+      <div class="section__label">КАК ЭТО РАБОТАЕТ</div>
+      <h2 class="section__title">Три шага до сна-фильма</h2>
+      <div class="steps">
+        <div class="steps__item">
+          <div class="steps__number">1</div>
+          <div class="steps__icon">
+            <img class="steps__icon-img" src="./assets/icons/map.svg" alt="">
+          </div>
+          <h3 class="steps__heading">Найди нас на карте и приди к нам</h3>
+          <p class="steps__text">В наших точках — фильмы, сериалы и оригинальные истории в жанре управляемых снов</p>
+        </div>
+        <div class="steps__item">
+          <div class="steps__number">2</div>
+          <div class="steps__icon">
+            <img class="steps__icon-img" src="./assets/icons/admin.svg" alt="">
+          </div>
+          <h3 class="steps__heading">Подойди к администратору</h3>
+          <p class="steps__text">Администратор встречает тебя у стойки, рассказывает все подробности и провожает в персональную капсулу сна</p>
+        </div>
+        <div class="steps__item">
+          <div class="steps__number">3</div>
+          <div class="steps__icon">
+            <img class="steps__icon-img" src="./assets/icons/hero.svg" alt="">
+          </div>
+          <h3 class="steps__heading">Стань главным героем</h3>
+          <p class="steps__text">Технология управляемых сновидений погружает тебя в выбранный мир. Ты внутри истории</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- FESTIVALS -->
+    <section class="section section__dark" id="festivals">
+      <div class="festivals__inner">
+        <div class="festivals__info">
+          <div class="section__label">МЕРОПРИЯТИЯ</div>
+          <h2 class="section__title">Фестиваль фильмоснов <br>в Астане</h2>
+          <p class="section__text festivals__desc">Мы проводим международный фестиваль, где авторы создают сновидения как кинематографические произведения. Астана — первый город на этом пути</p>
+          <button class="btn btn--primary btn--full festivals__cta" data-open-modal="festivals" data-modal-type="tickets">Купить билеты</button>
+        </div>
+        <div class="festivals__posters">
+          <div class="festivals__poster">
+            <img class="festivals__poster-img" src="./assets/images/events/event-1.png" alt="Фестиваль — событие 1">
+          </div>
+          <div class="festivals__poster">
+            <img class="festivals__poster-img" src="./assets/images/events/event-2.png" alt="Фестиваль — событие 2">
+          </div>
+          <div class="festivals__poster festivals__poster--hidden">
+            <img class="festivals__poster-img" src="./assets/images/events/event-3.png" alt="Фестиваль — событие 3">
+          </div>
+        </div>
+      </div>
+      <p class="section__text festivals__desc--mobile">Мы проводим международный фестиваль, где авторы создают сновидения как кинематографические произведения. Астана — первый город на этом пути</p>
+      <button class="btn btn--primary btn--full festivals__cta--mobile" data-open-modal="festivals" data-modal-type="tickets">Купить билеты</button>
+
+      <!-- Tickets Modal -->
+      <div class="section-modal" data-section-modal="tickets">
+        <div class="section-modal__overlay"></div>
+        <div class="section-modal__dialog">
+          <div class="section-modal__glow1"></div>
+          <div class="section-modal__glow2"></div>
+          <div class="section-modal__stars" data-stars="25"></div>
+          <button class="section-modal__close" data-close-modal aria-label="Закрыть">✕</button>
+          <div class="section-modal__handle"></div>
+          <div class="section-modal__content">
+            <form class="section-modal__form">
+              <div class="section-modal__badge"><i class="ti ti-ticket"></i> КУПИТЬ БИЛЕТ</div>
+              <h2 class="section-modal__title">Посети фестиваль <em class="section-modal__title-accent">в Астане</em></h2>
+              <p class="section-modal__subtitle">Оставь контакты — специалист свяжется с тобой для покупки билета</p>
+              <div class="form__group">
+                <label class="form__label">ИМЯ</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-user form__input-icon"></i>
+                  <input class="form__input" type="text" placeholder="Как вас зовут?" autocomplete="name" required>
+                </div>
+              </div>
+              <div class="form__group">
+                <label class="form__label">НОМЕР ТЕЛЕФОНА</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-phone form__input-icon"></i>
+                  <input class="form__input" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+                </div>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">
+                <i class="ti ti-send"></i> Отправить заявку
+              </button>
+              <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+            <div class="form-success">
+              <div class="form-success__icon"><i class="ti ti-check"></i></div>
+              <h3 class="form-success__title">Заявка отправлена!</h3>
+              <p class="form-success__text">Мы получили ваши данные и вышлем ссылку на билеты в течение одного рабочего дня.</p>
+              <div class="form-success__pill"><i class="ti ti-clock"></i> Ответим до завтра</div>
+              <button class="form-success__close" data-close-modal>Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- MERCH -->
+    <section class="section" id="merch">
+      <div class="merch__inner">
+        <div class="section__label">МАГАЗИН</div>
+        <h2 class="section__title merch__title">Мерч бренда</h2>
+        <p class="merch__text">Доступно для покупки в любой из наших точек твоего города</p>
+        <div class="merch__grid">
+          <div class="merch__card">
+            <div class="merch__card-image">
+              <img src="./assets/images/merch/merch-1.png" alt="Полотенце">
+            </div>
+            <div class="merch__card-info">
+              <h4 class="merch__card-title">Полотенце</h4>
+              <span class="merch__card-price">33 500 ₸</span>
+            </div>
+          </div>
+          <div class="merch__card">
+            <div class="merch__card-image">
+              <img src="./assets/images/merch/merch-2.png" alt="Маска для сна">
+            </div>
+            <div class="merch__card-info">
+              <h4 class="merch__card-title">Маска для сна</h4>
+              <span class="merch__card-price">18 900 ₸</span>
+            </div>
+          </div>
+          <div class="merch__card">
+            <div class="merch__card-image">
+              <img src="./assets/images/merch/merch-3.png" alt="Шоппер">
+            </div>
+            <div class="merch__card-info">
+              <h4 class="merch__card-title">Шоппер</h4>
+              <span class="merch__card-price">22 200 ₸</span>
+            </div>
+          </div>
+          <div class="merch__card">
+            <div class="merch__card-image">
+              <img src="./assets/images/merch/merch-4.png" alt="Свитшот">
+            </div>
+            <div class="merch__card-info">
+              <h4 class="merch__card-title">Свитшот</h4>
+              <span class="merch__card-price">21 800 ₸</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- FRANCHISE -->
+    <section class="section section__dark" id="franchise">
+      <div class="franchise__inner">
+        <div class="franchise__content">
+          <div class="section__label">ПАРТНЁРАМ</div>
+          <h2 class="section__title franchise__title">Открой точку в своём городе</h2>
+          <p class="section__text">Готовая бизнес-модель, оборудование, поддержка запуска и доступ к каталогу сновидений. Всё что нужно — помещение в торговом центре.</p>
+          <div class="franchise__stats">
+            <div class="franchise__stat">
+              <div class="franchise__stat-value">12</div>
+              <div class="franchise__stat-label">городов в планах</div>
+            </div>
+            <div class="franchise__stat">
+              <div class="franchise__stat-value">2–6</div>
+              <div class="franchise__stat-label">капсул на точку</div>
+            </div>
+            <div class="franchise__stat">
+              <div class="franchise__stat-value">90</div>
+              <div class="franchise__stat-label">дней арендных каникул</div>
+            </div>
+          </div>
+          <div class="franchise__pdf">
+            <div class="franchise__pdf-icon">
+              <img src="./assets/icons/book.svg" alt="">
+            </div>
+            <div>
+              <h4 class="franchise__pdf-title">Книга франшизы</h4>
+              <span class="franchise__pdf-desc">PDF · Полное описание концепции</span>
+            </div>
+          </div>
+          <div class="franchise__buttons">
+            <button class="btn btn--primary" data-open-modal="franchise" data-modal-type="partner">Стать партнёром</button>
+            <a class="btn btn--ghost" href="./book.html">Прочесть книгу онлайн</a>
+          </div>
+        </div>
+        <div class="franchise__ads-wrap">
+          <div class="franchise__ads-label">РЕКЛАМНЫЕ КОМПАНИИ</div>
+          <div class="franchise__ads-grid">
+            <a href="./cinema.html" target="_blank"><img src="./assets/images/adv/adv-1.png" alt="Плакат 1"></a>
+            <a href="./sleepburg.html" target="_blank"><img src="./assets/images/adv/adv-2.png" alt="Плакат 2"></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Partner Modal -->
+      <div class="section-modal" data-section-modal="partner">
+        <div class="section-modal__overlay"></div>
+        <div class="section-modal__dialog">
+          <div class="section-modal__glow1"></div>
+          <div class="section-modal__glow2"></div>
+          <div class="section-modal__stars" data-stars="25"></div>
+          <button class="section-modal__close" data-close-modal aria-label="Закрыть">✕</button>
+          <div class="section-modal__handle"></div>
+          <div class="section-modal__content">
+            <form class="section-modal__form">
+              <div class="section-modal__badge"><i class="ti ti-moon"></i> СТАТЬ ПАРТНЁРОМ</div>
+              <h2 class="section-modal__title">Открой точку <em class="section-modal__title-accent">в своём городе</em></h2>
+              <p class="section-modal__subtitle">Оставь контакты — мы расскажем о франшизе и об остальных условиях сотрудничества</p>
+              <div class="form__group">
+                <label class="form__label">ИМЯ</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-user form__input-icon"></i>
+                  <input class="form__input" type="text" placeholder="Как вас зовут?" autocomplete="name" required>
+                </div>
+              </div>
+              <div class="form__group">
+                <label class="form__label">НОМЕР ТЕЛЕФОНА</label>
+                <div class="form__input-wrap">
+                  <i class="ti ti-phone form__input-icon"></i>
+                  <input class="form__input" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+                </div>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">
+                <i class="ti ti-send"></i> Отправить заявку
+              </button>
+              <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+            <div class="form-success">
+              <div class="form-success__icon"><i class="ti ti-check"></i></div>
+              <h3 class="form-success__title">Заявка отправлена!</h3>
+              <p class="form-success__text">Мы получили ваши данные и свяжемся с вами в течение одного рабочего дня.</p>
+              <div class="form-success__pill"><i class="ti ti-clock"></i> Ответим до завтра</div>
+              <button class="form-success__close" data-close-modal>Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer section__dark">
+      <a href="./index.html" class="logo">
+        <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+      </a>
+      <div class="footer__links">
+        <button class="footer__link footer__link--placeholder" type="button">Политика конфиденциальности</button>
+        <a class="footer__link" href="./book.html">Книга франшизы</a>
+      </div>
+      <div class="footer__copy">© 2026 Засыпай на Премьере</div>
+    </footer>
+
+  </div>
+<script src="./javascript/main.js"></script>
+<script src="./javascript/modal.js"></script>
+</body>
+</html>

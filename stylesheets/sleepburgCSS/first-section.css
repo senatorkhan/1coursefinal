@@ -1,0 +1,190 @@
+.first-section {
+  position: relative;
+
+}
+
+.first-section .title {
+  text-align: center;
+  z-index: 10;
+  margin-top: 30px;
+}
+
+.first-section .background {
+  position: relative;
+  margin-top: -90px;
+  height: 374px;
+  width: 100%;
+}
+
+.background-light, .background-dark {
+  position: absolute;
+  height: 374px;  
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.background-light-animate {
+  opacity: 0;
+}
+
+
+
+.first-section .frame {
+  position: absolute;
+  width: 100%;
+  z-index: 110;
+  pointer-events: none; 
+  bottom: 0;
+  left: 0;
+}
+
+.frame-1 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 100;
+}
+.frame-2 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 99;
+  max-width: 1440px;
+  width: 100%;
+}
+.frame-3 {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+}
+
+
+
+
+.star {
+  position: absolute; 
+}
+.star1 {
+  transform: scale(0.8);
+  left: 2%;
+  top: 13%;
+}
+.star2 {
+  transform: rotate(45deg) scale(0.6);
+  left: 8%;
+  top: 7%;
+}
+.star3 {
+  transform: rotate(45deg) scale(0.6);
+  right: 8%;
+  top: 7%;
+}
+.star4 {
+  transform: scale(0.8);
+  right: 2%;
+  top: 13%;
+}
+
+
+@media (max-width: 1000px) {
+  .star1 {
+
+    transform: scale(0.7);
+  }
+  .star2 {
+    transform: rotate(45deg) scale(0.5);
+
+  }
+  .star3 {
+    transform: rotate(45deg) scale(0.5);
+
+  }
+  .star4 {
+    transform: scale(0.7);
+
+  }
+}
+@media (max-width: 800px) {
+  h2 {
+    -webkit-text-stroke: 2px #FFF4BF;
+  }
+  .background-light, .background-dark {
+    height: 260px;  
+    object-position: left;
+  }
+  .first-section .background {
+    margin-top: -30px;
+  }
+
+  .first-section .background {
+    height: 260px;
+  }
+  .frame-3 {
+    height: 450px;
+  }
+  .frame-1 {
+    height: 450px;
+  }
+}
+
+@media (max-width: 520px) {
+  .frame-3 {
+    height: 300px;
+  }
+  .frame-1 {
+    height: 300px;
+  }
+  .star1 {
+    left: 1%;
+    top: 6%;
+    transform: scale(0.3);
+  }
+  .star2 {
+    transform: rotate(45deg) scale(0.2);
+    left: 6%;
+    top: 2%;
+  }
+  .star3 {
+    transform: rotate(45deg) scale(0.2);
+    right: 6%;
+    top: 2%;
+  }
+  .star4 {
+    transform: scale(0.3);
+    right: 1%;
+    top: 6%;
+  }
+}
+.fs-banana {
+  cursor: pointer;
+  position: absolute;
+  z-index: 125;
+  width: clamp(40px, 8vw, 120px);
+  animation: move-banana 15s linear infinite;
+}
+.fs-banana-animate {
+  animation-play-state: paused !important;
+}
+@keyframes move-banana {
+  0% {
+    top: 10%;
+    left: 10%;
+  }
+  25% {
+    top: 60%;
+    left: 80%;
+  }
+  50% {
+    top: 85%;
+    left: 15%;
+  }
+  75% {
+    top: 20%;
+    left: 70%;
+  }
+  100% {
+    top: 10%;
+    left: 10%;
+  }
+}

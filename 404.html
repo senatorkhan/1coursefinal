@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Засыпай на Премьере</title>
+  <link rel="stylesheet" href="./stylesheets/reset.css">
+  <link rel="stylesheet" href="./stylesheets/main.css">
+</head>
+<body>
+
+<div class="error-page">
+  <header class="page-header">
+    <a href="./index.html" class="logo">
+      <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+    </a>
+
+    <nav class="page-header__nav">
+      <a class="page-header__nav-link" href="./index.html#hero">О нас</a>
+      <a class="page-header__nav-link" href="./index.html#festivals">Фестиваль</a>
+      <a class="page-header__nav-link" href="./index.html#merch">Мерч</a>
+      <a class="page-header__nav-link" href="./index.html#franchise">Франшиза</a>
+    </nav>
+
+    <a class="btn btn--primary page-header__cta" href="./index.html#hero">Забронировать сеанс</a>
+
+    <button class="page-header__burger" data-nav-open aria-label="Меню">
+      <span class="page-header__burger-line"></span>
+      <span class="page-header__burger-line"></span>
+      <span class="page-header__burger-line"></span>
+    </button>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer">
+    <div class="nav-drawer__overlay" data-nav-close></div>
+    <div class="nav-drawer__panel">
+      <button class="nav-drawer__close" data-nav-close aria-label="Закрыть">✕</button>
+      <a class="nav-drawer__link" href="./index.html#hero">О нас</a>
+      <a class="nav-drawer__link" href="./index.html#festivals">Фестиваль</a>
+      <a class="nav-drawer__link" href="./index.html#merch">Мерч</a>
+      <a class="nav-drawer__link" href="./index.html#franchise">Франшиза</a>
+      <a class="btn btn--primary nav-drawer__cta" href="./index.html#hero">Забронировать сеанс</a>
+    </div>
+  </div>
+
+  <main class="error-page__main">
+    <div class="error-page__content">
+      <img class="error-page__img" src="./assets/images/404.png" alt="404">
+      <p class="error-page__text">Эта страница не найдена, пожалуйста пройди на главную</p>
+      <a class="btn btn--primary error-page__btn" href="./index.html">На главную</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="./index.html" class="logo">
+      <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+    </a>
+    <div class="footer__links">
+      <button class="footer__link footer__link--placeholder" type="button">Политика конфиденциальности</button>
+      <a class="footer__link" href="./book.html">Книга франшизы</a>
+    </div>
+    <div class="footer__copy">© 2026 Засыпай на Премьере</div>
+  </footer>
+</div>
+
+<script src="./javascript/main.js"></script>
+</body>
+</html>

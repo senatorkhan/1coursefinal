@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Книга франшизы — Засыпай на Премьере</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="./stylesheets/reset.css">
+  <link rel="stylesheet" href="./stylesheets/main.css">
+  <link rel="stylesheet" href="./stylesheets/book.css">
+</head>
+<body>
+
+<div class="page">
+<div class="book-page">
+  <header class="page-header">
+    <a href="./index.html" class="logo">
+      <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+    </a>
+
+    <nav class="page-header__nav">
+      <a class="page-header__nav-link" href="./index.html#hero">О нас</a>
+      <a class="page-header__nav-link" href="./index.html#festivals">Фестиваль</a>
+      <a class="page-header__nav-link" href="./index.html#merch">Мерч</a>
+      <a class="page-header__nav-link" href="./index.html#franchise">Франшиза</a>
+    </nav>
+
+    <a class="btn btn--primary page-header__cta" href="./index.html#hero">Забронировать сеанс</a>
+
+    <button class="page-header__burger" data-nav-open aria-label="Меню">
+      <span class="page-header__burger-line"></span>
+      <span class="page-header__burger-line"></span>
+      <span class="page-header__burger-line"></span>
+    </button>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer">
+    <div class="nav-drawer__overlay" data-nav-close></div>
+    <div class="nav-drawer__panel">
+      <button class="nav-drawer__close" data-nav-close aria-label="Закрыть">✕</button>
+      <a class="nav-drawer__link" href="./index.html#hero">О нас</a>
+      <a class="nav-drawer__link" href="./index.html#festivals">Фестиваль</a>
+      <a class="nav-drawer__link" href="./index.html#merch">Мерч</a>
+      <a class="nav-drawer__link" href="./index.html#franchise">Франшиза</a>
+      <a class="btn btn--primary nav-drawer__cta" href="./index.html#hero">Забронировать сеанс</a>
+    </div>
+  </div>
+
+  <main class="book-page__main">
+    <div class="book-page__container">
+      <div class="book-carousel">
+        <div class="book-carousel__track" id="bookTrack"></div>
+        <div class="book-carousel__controls">
+          <button class="book-carousel__btn" id="bookPrev" aria-label="Предыдущая страница">
+            <i class="ti ti-chevron-left"></i>
+          </button>
+          <button class="book-carousel__btn" id="bookNext" aria-label="Следующая страница">
+            <i class="ti ti-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="./index.html" class="logo">
+      <img class="logo__img" src="./assets/icons/logo.svg" alt="Засыпай на Премьере">
+    </a>
+    <div class="footer__links">
+      <button class="footer__link footer__link--placeholder" type="button">Политика конфиденциальности</button>
+      <a class="footer__link" href="./book.html">Книга франшизы</a>
+    </div>
+    <div class="footer__copy">© 2026 Засыпай на Премьере</div>
+  </footer>
+</div>
+</div>
+
+<script src="./javascript/main.js"></script>
+<script src="./javascript/book.js"></script>
+</body>
+</html>
